@@ -1,0 +1,3 @@
+Welcome to the writings wiki!
+
+It supports Org-Mode, which is great!
